@@ -1,0 +1,12 @@
+# Eclipse IDE files
+.classpath
+.project
+.settings/
+.jsdtscope
+
+# OS files
+.DS_Store
+
+# Build output
+bin/
+build/
